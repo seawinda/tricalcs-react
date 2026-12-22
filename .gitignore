@@ -30,3 +30,5 @@ yarn-error.log*
 *.psd
 *.sublime*
 Thumbs.db
+/test-results/
+/playwright-report/
