@@ -6,37 +6,32 @@
   "dependencies": {
     "@fortawesome/fontawesome-svg-core": "^1.2.25",
     "@fortawesome/free-brands-svg-icons": "^5.11.2",
-    "@fortawesome/free-regular-svg-icons": "^5.11.2",
-    "@fortawesome/free-solid-svg-icons": "^5.11.2",
     "@fortawesome/react-fontawesome": "^0.1.5",
-    "bootstrap": "^4.3.1",
-    "gh-pages": "^5.0.0",
     "hh-mm-ss": "^1.2.0",
-    "moment": "^2.31.0",
-    "node-sass": "^9.0.0",
-    "npm": "^11.21.3",
     "react": "^16.9.0",
     "react-compound-slider": "^2.2.0",
-    "react-datetime": "^2.16.3",
     "react-dom": "^16.9.0",
-    "react-scripts": "5.0.1",
     "react-simple-timefield": "^2.0.3"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject",
+    "start": "vite --host localhost",
+    "build": "vite build",
+    "test": "playwright test",
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d build"
-  },
-  "eslintConfig": {
-    "extends": "react-app"
+    "deploy": "gh-pages -d build",
+    "preview": "vite preview --host localhost",
+    "build:pages": "vite build --outDir docs"
   },
   "browserslist": [
     ">0.2%",
     "not dead",
     "not ie <= 11",
     "not op_mini all"
-  ]
+  ],
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "gh-pages": "^6.3.0",
+    "sass": "1.97.3",
+    "vite": "^6.4.6"
+  }
 }
